@@ -1,6 +1,6 @@
 # Hi, I'm Mario 👋
 
-Frontend developer with 5 years of experience building production web apps for telecom, travel, cloud and sports. I work mainly with TypeScript, React/Next.js and Vue/Nuxt. Now I'm moving into full-stack: building Supabase-backed apps with PostgreSQL, row-level security and LLM features.
+I build production web apps. At Barrage I've shipped a GPU cloud console, a B2B travel booking platform and an ICT portal with 10+ integrated services, across telecom, travel, cloud and sports. I work mainly with TypeScript, React/Next.js and Vue/Nuxt, and I'm now moving into full-stack: Supabase, PostgreSQL and server APIs.
 
 -----
 
@@ -39,26 +39,25 @@ Frontend developer with 5 years of experience building production web apps for t
 
 ## 🚀 Currently building
 
-- 🧱 Learning full-stack properly: server APIs, database design, auth and deployment, through Revio
-- 🧩 **Revio**: full-stack SaaS for salon booking and team management, using Nuxt 4, Supabase and the Claude API → [live link / repo link]
-- 🤖 Experimenting with LLM features that return validated JSON to the UI
+- 🧩 **Revio**: full-stack SaaS for salon booking and team management, built with Nuxt 4, Supabase (Auth, RLS) and PostgreSQL → [live link / repo link]
+- 🧱 Working on server APIs, database design and deployment through Revio
 
 -----
 
 ## 💼 Selected work
 
-- 📊 Multi-tenant SaaS console for GPU cloud provisioning (Nuxt, TypeScript)
-- ✈️ B2B travel booking platform with real-time notifications (Vue 3, Pusher)
-- 🧾 ICT service portal integrating 10+ business services under one OAuth login
-- 🌐 Public websites with headless CMS and full-text search
+- 📊 **GPU cloud console**: multi-tenant SaaS for GPU provisioning, built with Nuxt and TypeScript
+- ✈️ **B2B travel booking platform**: booking flows with real-time notifications, built with Vue 3 and Pusher
+- 🧾 **ICT service portal**: 10+ business services under one OAuth login
+- 🌐 **Public websites**: headless CMS integrations and full-text search
 
 -----
 
 ## 🧠 How I work
 
-- Clean component architecture and typed APIs
-- Tests for the parts that break in production
-- Pixel-accurate implementation from Figma, with accessibility in mind
+- Reusable components and typed APIs, so features ship faster and break less
+- Unit and end-to-end tests (Vitest, Playwright) for the parts that break in production
+- Pixel-accurate UI from Figma, with accessibility in mind
 
 📍 Đakovo, Croatia · open to remote roles with EU and international teams
 
