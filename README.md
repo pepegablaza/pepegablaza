@@ -6,21 +6,22 @@ I build production web apps. At Barrage I've shipped a GPU cloud console, a B2B 
 
 ## 🛠️ Tech Stack
 
-**Primary**
+**Frontend**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
 ![Nuxt.js](https://img.shields.io/badge/Nuxt.js-00C58E?style=for-the-badge&logo=nuxt.js&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 
 **Backend & data**
 
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 **AI**
@@ -31,6 +32,7 @@ I build production web apps. At Barrage I've shipped a GPU cloud console, a B2B 
 
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Maestro](https://img.shields.io/badge/Maestro-6B4FBB?style=for-the-badge&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
@@ -39,8 +41,8 @@ I build production web apps. At Barrage I've shipped a GPU cloud console, a B2B 
 
 ## 🚀 Currently building
 
-- 🧩 **Revio**: full-stack SaaS for salon booking and team management, built with Nuxt 4, Supabase (Auth, RLS) and PostgreSQL → [live link / repo link]
-- 🧱 Working on server APIs, database design and deployment through Revio
+- 🧩 **Revio**: booking and daily operations SaaS for small service businesses. Expo owner app (iOS/Android), Next.js booking web, Supabase backend (Postgres, RLS, RPCs) → [live link / repo link]
+- 🧱 Pilot code complete, preparing the store launch. Business rules live in Postgres: double-booking constraints, RLS, idempotent writes
 
 -----
 
@@ -56,7 +58,7 @@ I build production web apps. At Barrage I've shipped a GPU cloud console, a B2B 
 ## 🧠 How I work
 
 - Reusable components and typed APIs, so features ship faster and break less
-- Unit and end-to-end tests (Vitest, Playwright) for the parts that break in production
+- Unit and end-to-end tests (Vitest, Playwright, Maestro) for the parts that break in production
 - Pixel-accurate UI from Figma, with accessibility in mind
 
 📍 Đakovo, Croatia · open to remote roles with EU and international teams
